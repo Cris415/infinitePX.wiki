@@ -8,17 +8,17 @@ InfinitePx, a 500px clone, is an application for photographers to upload photos 
 
 * Users can sign up, sign in, logout
 * Users can use a demo login to try the site
-* Users can't user certain features without logging in (creating posts and following)
+* Users can't use certain features without logging in (creating posts and following)
 
 #### 3. Posts (04/08/2021, 2 days)
 
 * Logged in users can create a post which includes a photo
 * Users can view posts
-* Logged in users an edit their own existing posts
+* Logged in users can edit and delete their own existing posts
 
 #### 4. Follows (04/12/2021, 2 days)
 
-* Logged in users can follow other users with the click of an icon
+* Logged in users can follow and unfollow other users with the click of an icon
 * Display the number of follows on user's profile 
 
 #### 5. Profile and Home Feed  (04/13/2021, 1 days)
