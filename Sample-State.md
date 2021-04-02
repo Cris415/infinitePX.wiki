@@ -28,6 +28,16 @@
         userId: 22,
         createdAt: "05-13-2020"
       }
+    }, 
+    follows: {
+      2: {
+        id: 2,
+        followerId: 10
+      },
+      10: {
+        id: 2,
+        followerId: 10
+      } 
     }
   },
   session: {
@@ -38,5 +48,6 @@
     postForm: ["Must select a photo for upload"],
   }
 }
+
 ```
 
