@@ -1,4 +1,4 @@
-# Welcome to the infinitePX wiki!
+## Welcome to the infinitePX wiki!
 
 [infinitePX Live](https://github.com/Cris415/infinitePX/wiki/Home/)
 
