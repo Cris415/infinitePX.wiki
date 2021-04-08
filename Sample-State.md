@@ -4,13 +4,11 @@
     users: {
       2: {
         id: 2,
-        username: "snapshot",
-        email: "hey@email.com"
+        username: "snapshot"
       },
       8: {
         id: 8,
-        username: "amandaPhotos",
-        email: "amanda@email.com"
+        username: "amandaPhotos"
       }
     },
     posts: {
@@ -41,11 +39,11 @@
     }
   },
   session: {
-    currentUserId: 22,
+    id: 22,
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    postForm: ["Must select a photo for upload"],
+    posts: ["Must select a photo for upload"],
   }
 }
 
