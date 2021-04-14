@@ -4,11 +4,11 @@
     users: {
       2: {
         id: 2,
-        username: "snapshot"
+        username: "Ansel"
       },
       8: {
         id: 8,
-        username: "amandaPhotos"
+        username: "Annie"
       }
     },
     posts: {
@@ -29,12 +29,12 @@
     }, 
     follows: {
       2: {
-        id: 100
+        id: 100,
         followedId: 2,
         followerId: 10
       },
       10: {
-        id: 102
+        id: 102,
         followedId: 10,
         followerId: 2
       } 
