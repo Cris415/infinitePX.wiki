@@ -29,12 +29,12 @@
     }, 
     follows: {
       2: {
-        id: 2,
+        followedId: 2,
         followerId: 10
       },
       10: {
-        id: 2,
-        followerId: 10
+        followedId: 10,
+        followerId: 2
       } 
     }
   },
