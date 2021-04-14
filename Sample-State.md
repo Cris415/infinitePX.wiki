@@ -41,6 +41,9 @@
   session: {
     id: 22,
   },
+  ui: {
+    loading: false
+  },
   errors: {
     login: ["Incorrect username/password combination"],
     posts: ["Must select a photo for upload"],
