@@ -1,3 +1,5 @@
+
+
 # Postgres Database Schema
 
 # `users` 
@@ -34,11 +36,26 @@
 
 # `tags`
 
-| **column name** | **data type** | **details**                    |
-| --------------- | :-----------: | ------------------------------ |
-| `id`            | integer       | not null, primary key          |
-| `post_id`       | integer       | not null, indexed, foreign key |
-| `name`          | string        | not null, indexed              |
+| **column name** | **data type** | **details**           |
+| --------------- | :-----------: | --------------------- |
+| `id`            |    integer    | not null, primary key |
+| `name`          |    string     | not null, indexed     |
+| `created_at`    |   datetime    | not null              |
+| `updated_at`    |   datetime    | not null              |
+
+* index on `name, unique: true`
+
+
+
+# `tagged_posts`
+
+| column name  | data type | details                        |
+| ------------ | :-------: | :----------------------------- |
+| `id`         |  integer  | not null, primary key          |
+| `post_id`    |  integer  | not null, indexed, foreign key |
+| `tag_id`     |  integer  | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
 
 * `post_id` references `posts`
 * index on `[:post_id, :name], unique: true`
@@ -57,4 +74,21 @@
 
 * `followed_id` and `follower_id` reference `users` 
 * index on `[:followed_id, :follower_id], unique: true`
+
+
+
+# `comments`
+
+| column name  | data  type | details               |
+| ------------ | :--------: | --------------------- |
+| `id`         |  integer   | not null, primary key |
+| `author_id`  |  integer   | not null, foreign key |
+| `post_id`    |  integer   | not null, foreign key |
+| `comment`    |    text    | not null              |
+| `created_at` |  datetime  | not null              |
+| `updated_at` |  datetime  | not null              |
+
+* index on `author_id, unique: false`
+* index on `post_id, unique: false`
+
 
